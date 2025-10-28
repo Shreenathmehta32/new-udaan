@@ -25,7 +25,7 @@ export const upcomingEvents = [
     id: 'event-up-1',
     title: 'Annual Aeromodelling Competition',
     date: 'August 25, 2024',
-    location: 'University Airfield',
+    location: 'PCE',
     description: 'Showcase your flying skills and aircraft designs in our flagship annual competition. Prizes for best design, aerobatics, and more.'
   },
   {
