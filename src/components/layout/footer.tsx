@@ -5,7 +5,7 @@ import Image from 'next/image';
 const socialLinks = [
   { icon: Instagram, href: 'https://www.instagram.com/udaan_aeromodelling_club?igsh=ZGhhMWdnMjNldDA=', name: 'Instagram' },
   { icon: Github, href: '#', name: 'Github' },
-  { icon: Linkedin, href: '#', name: 'LinkedIn' },
+  { icon: Linkedin, href: 'https://www.linkedin.com/company/udaan-aeromodelling-club/', name: 'LinkedIn' },
 ];
 
 const Footer = () => {
