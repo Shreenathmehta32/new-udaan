@@ -83,8 +83,8 @@ export const achievements = [
 export const teamMembers = [
   {
     id: 'team-1',
-    name: 'Rohan Verma',
-    role: 'Club President & Lead Designer',
+    name: 'Navratan Solanki',
+    role: 'Captain PCE',
     imageId: 'team-1'
   },
   {
