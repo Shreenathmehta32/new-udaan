@@ -21,7 +21,7 @@ const AboutUsSection = () => {
               <CardTitle className="font-headline mt-4">8+ Times Winners</CardTitle>
             </CardHeader>
             <CardContent className="text-center text-muted-foreground">
-              <p>To inspire and empower the next generation of aerospace leaders by providing hands-on experience, fostering collaboration, and encouraging out-of-the-box thinking in aircraft design and development.</p>
+              <p>We are proud to announce that our team has triumphed in 8 Aeromodelling Events across IITs and NITs!</p>
             </CardContent>
           </Card>
 
