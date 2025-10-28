@@ -14,8 +14,8 @@ const HeroSection = () => {
         </p>
         <div className="flex justify-center gap-4">
           <Button size="lg" asChild style={{ boxShadow: '0 0 20px -5px hsl(var(--primary))' }}>
-            <Link href="/projects">
-              Explore Projects <ChevronRight className="h-5 w-5" />
+            <Link href="/about">
+              About Us <ChevronRight className="h-5 w-5" />
             </Link>
           </Button>
           <Button size="lg" variant="outline" asChild>

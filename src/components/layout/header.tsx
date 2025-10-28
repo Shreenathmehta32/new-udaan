@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
 const navLinks = [
-  { href: '/projects', label: 'Projects' },
+  { href: '/about', label: 'About Us' },
   { href: '/events', label: 'Events' },
   { href: '/achievements', label: 'Achievements' },
   { href: '/team', label: 'Team' },
