@@ -17,7 +17,7 @@ const Header = () => {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 items-center">
         <Link href="/" className="mr-6 flex items-center gap-2">
-          <Image src="https://i.postimg.cc/8Pj321dM/udaan-logo.png" alt="UDAAN Logo" width={40} height={40} className="h-10 w-10" />
+          <Image src="https://i.postimg.cc/MKCt3k26/udaan-1.png" alt="UDAAN Logo" width={40} height={40} className="h-10 w-10" />
           <span className="font-headline text-lg font-bold">UDAAN</span>
         </Link>
         
@@ -44,7 +44,7 @@ const Header = () => {
             <SheetContent side="right">
               <nav className="mt-8 grid gap-6 text-lg font-medium">
                 <Link href="/" className="flex items-center gap-2 text-lg font-semibold">
-                  <Image src="https://i.postimg.cc/8Pj321dM/udaan-logo.png" alt="UDAAN Logo" width={24} height={24} className="h-6 w-6" />
+                  <Image src="https://i.postimg.cc/MKCt3k26/udaan-1.png" alt="UDAAN Logo" width={24} height={24} className="h-6 w-6" />
                   <span className="sr-only">UDAAN</span>
                 </Link>
                 {navLinks.map((link) => (
