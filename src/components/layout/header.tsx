@@ -30,12 +30,6 @@ const Header = () => {
 
         <div className="flex flex-1 items-center justify-end gap-2">
           <ThemeToggleButton />
-          <Button variant="ghost" asChild>
-            <Link href="/login">Login</Link>
-          </Button>
-          <Button asChild style={{ boxShadow: '0 0 15px -5px hsl(var(--primary))' }}>
-            <Link href="/signup">Sign Up</Link>
-          </Button>
         </div>
 
         <div className="ml-2 md:hidden">
