@@ -30,6 +30,11 @@ const Header = () => {
         </nav>
 
         <div className="flex flex-1 items-center justify-end gap-2">
+          <Button variant="outline" asChild>
+            <Link href="https://www.isro.gov.in/" target="_blank" rel="noopener noreferrer">
+              ISRO
+            </Link>
+          </Button>
           <ThemeToggleButton />
         </div>
 
