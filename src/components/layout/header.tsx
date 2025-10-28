@@ -1,8 +1,9 @@
 import Link from 'next/link';
-import { Rocket, Menu } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { ThemeToggleButton } from '@/components/ui/theme-toggle-button';
+import Image from 'next/image';
 
 const navLinks = [
   { href: '/about', label: 'About Us' },
@@ -16,7 +17,7 @@ const Header = () => {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 items-center">
         <Link href="/" className="mr-6 flex items-center gap-2">
-          <Rocket className="h-6 w-6 text-primary" style={{ filter: 'drop-shadow(0 0 5px hsl(var(--primary)))' }} />
+          <Image src="https://i.postimg.cc/8Pj321dM/udaan-logo.png" alt="UDAAN Logo" width={40} height={40} className="h-10 w-10" />
           <span className="font-headline text-lg font-bold">UDAAN</span>
         </Link>
         
@@ -43,7 +44,7 @@ const Header = () => {
             <SheetContent side="right">
               <nav className="mt-8 grid gap-6 text-lg font-medium">
                 <Link href="/" className="flex items-center gap-2 text-lg font-semibold">
-                  <Rocket className="h-6 w-6 text-primary" />
+                  <Image src="https://i.postimg.cc/8Pj321dM/udaan-logo.png" alt="UDAAN Logo" width={24} height={24} className="h-6 w-6" />
                   <span className="sr-only">UDAAN</span>
                 </Link>
                 {navLinks.map((link) => (
