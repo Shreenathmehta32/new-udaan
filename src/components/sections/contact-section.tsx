@@ -1,16 +1,9 @@
 "use client";
 
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { useEffect, useState } from "react";
 import ContactForm from "./contact-form";
 
 export function ContactSection() {
-    const [isClient, setIsClient] = useState(false);
-
-    useEffect(() => {
-        setIsClient(true);
-    }, []);
-
     return (
         <section id="contact" className="py-20">
             <div className="container">
@@ -23,7 +16,7 @@ export function ContactSection() {
                             </CardDescription>
                         </CardHeader>
                         <CardContent>
-                           {isClient && <ContactForm />}
+                           <ContactForm />
                         </CardContent>
                     </Card>
                 </div>
