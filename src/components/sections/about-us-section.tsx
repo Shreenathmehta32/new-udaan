@@ -18,7 +18,7 @@ const AboutUsSection = () => {
               <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary" style={{boxShadow: '0 0 15px -2px hsl(var(--primary))'}}>
                 <Rocket className="h-6 w-6" />
               </div>
-              <CardTitle className="font-headline mt-4">Our Mission</CardTitle>
+              <CardTitle className="font-headline mt-4">8+ Times Winners</CardTitle>
             </CardHeader>
             <CardContent className="text-center text-muted-foreground">
               <p>To inspire and empower the next generation of aerospace leaders by providing hands-on experience, fostering collaboration, and encouraging out-of-the-box thinking in aircraft design and development.</p>
