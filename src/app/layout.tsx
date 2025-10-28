@@ -6,7 +6,7 @@ import Footer from '@/components/layout/footer';
 import DynamicUniverseBackground from '@/components/ui/dynamic-universe-background';
 
 export const metadata: Metadata = {
-  title: 'Udaan Aerospace',
+  title: 'UDAAN',
   description: 'Soaring Beyond the Skies.',
 };
 

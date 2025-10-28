@@ -14,7 +14,7 @@ const Footer = () => {
         <div className="flex items-center gap-2">
            <Rocket className="h-5 w-5 text-primary" style={{ filter: 'drop-shadow(0 0 5px hsl(var(--primary)))' }} />
           <p className="text-center text-sm leading-loose text-muted-foreground">
-            &copy; {new Date().getFullYear()} Udaan Aerospace. All rights reserved.
+            &copy; {new Date().getFullYear()} UDAAN. All rights reserved.
           </p>
         </div>
         <div className="flex gap-4">

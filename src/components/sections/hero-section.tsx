@@ -10,7 +10,7 @@ const HeroSection = () => {
           Soaring Beyond the Skies
         </h1>
         <p className="mb-8 text-lg text-muted-foreground md:text-xl">
-          Welcome to Udaan Aerospace, where innovation takes flight. Explore our groundbreaking projects, join our events, and become part of a community that's shaping the future of aerospace.
+          Welcome to UDAAN, where innovation takes flight. Explore our groundbreaking projects, join our events, and become part of a community that's shaping the future of aerospace.
         </p>
         <div className="flex justify-center gap-4">
           <Button size="lg" asChild style={{ boxShadow: '0 0 20px -5px hsl(var(--primary))' }}>

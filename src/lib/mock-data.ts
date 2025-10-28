@@ -77,7 +77,7 @@ export const achievements = [
     id: 'ach-2',
     year: '2022',
     achievement: 'Club Foundation',
-    description: 'Udaan Aerospace was founded with the mission to foster a passion for aerospace engineering.'
+    description: 'UDAAN was founded with the mission to foster a passion for aerospace engineering.'
   },
 ];
 
