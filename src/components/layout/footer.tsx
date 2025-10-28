@@ -1,9 +1,10 @@
-import { Github, Instagram, Linkedin } from 'lucide-react';
+import { Github, Instagram, Linkedin, Youtube } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 
 const socialLinks = [
   { icon: Instagram, href: 'https://www.instagram.com/udaan_aeromodelling_club?igsh=ZGhhMWdnMjNldDA=', name: 'Instagram' },
+  { icon: Youtube, href: 'https://youtube.com/@udaanaeromodelingclub?si=Lkut5ysBWjH97F19', name: 'Youtube' },
   { icon: Github, href: '#', name: 'Github' },
   { icon: Linkedin, href: 'https://www.linkedin.com/company/udaan-aeromodelling-club/', name: 'LinkedIn' },
 ];
