@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Rocket, Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { ThemeToggleButton } from '@/components/ui/theme-toggle-button';
 
 const navLinks = [
   { href: '/about', label: 'About Us' },
@@ -28,6 +29,7 @@ const Header = () => {
         </nav>
 
         <div className="flex flex-1 items-center justify-end gap-2">
+          <ThemeToggleButton />
           <Button variant="ghost" asChild>
             <Link href="/login">Login</Link>
           </Button>
