@@ -1,3 +1,4 @@
+
 export const projects = [
   {
     id: 'proj-1',
@@ -89,20 +90,20 @@ export const teamMembers = [
   },
   {
     id: 'team-2',
-    name: 'Priya Singh',
-    role: 'Head of Avionics',
+    name: 'Harshwardhan Singh rathore',
+    role: 'captain PIET',
     imageId: 'team-2'
   },
   {
     id: 'team-3',
-    name: 'Sameer Khan',
-    role: 'Propulsion Team Lead',
+    name: 'Chirag',
+    role: 'Vice captain PCE',
     imageId: 'team-3'
   },
   {
     id: 'team-4',
-    name: 'Anjali Mehta',
-    role: 'Events Coordinator',
+    name: 'dhriti',
+    role: 'Vice Captain PIET',
     imageId: 'team-4'
   }
 ];
