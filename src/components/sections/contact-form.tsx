@@ -7,7 +7,7 @@ const ContactForm = () => {
     return (
         <div className="text-center">
              <Button asChild style={{ boxShadow: '0 0 20px -5px hsl(var(--primary))' }} size="lg">
-                <Link href="mailto:udaan@poornima.org">Send Message</Link>
+                <Link href="https://mail.google.com/mail/?view=cm&fs=1&to=udaan@poornima.org" target="_blank" rel="noopener noreferrer">Send Message</Link>
             </Button>
         </div>
     )
