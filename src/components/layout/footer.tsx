@@ -1,9 +1,9 @@
-import { Github, Twitter, Linkedin } from 'lucide-react';
+import { Github, Instagram, Linkedin } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 
 const socialLinks = [
-  { icon: Twitter, href: '#', name: 'Twitter' },
+  { icon: Instagram, href: 'https://www.instagram.com/udaan_aeromodelling_club?igsh=ZGhhMWdnMjNldDA=', name: 'Instagram' },
   { icon: Github, href: '#', name: 'Github' },
   { icon: Linkedin, href: '#', name: 'LinkedIn' },
 ];
