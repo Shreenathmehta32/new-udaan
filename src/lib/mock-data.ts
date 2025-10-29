@@ -185,15 +185,15 @@ export const teamMembers = [
     imageId: 'team-4'
   },
   {
-    id: 'team-3',
-    name: 'Chirag',
-    role: 'Vice captain PCE',
-    imageId: 'team-3'
-  },
-  {
     id: 'team-5',
     name: 'Bharat',
     role: 'Vice Captain PCE',
     imageId: 'team-5'
+  },
+  {
+    id: 'team-3',
+    name: 'Chirag',
+    role: 'Vice captain PCE',
+    imageId: 'team-3'
   }
 ];
