@@ -193,7 +193,7 @@ export const teamMembers = [
   {
     id: 'team-5',
     name: 'Bharat',
-    role: 'Vice Captain',
+    role: 'Vice Captain PCE',
     imageId: 'team-5'
   }
 ];
