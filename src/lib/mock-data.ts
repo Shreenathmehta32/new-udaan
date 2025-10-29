@@ -175,7 +175,7 @@ export const teamMembers = [
   {
     id: 'team-2',
     name: 'Navratan Solanki',
-    role: 'captain PIET',
+    role: 'Captain PCE',
     imageId: 'team-2'
   },
   {
