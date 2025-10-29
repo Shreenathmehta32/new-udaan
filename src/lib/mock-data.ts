@@ -169,7 +169,7 @@ export const teamMembers = [
   {
     id: 'team-1',
     name: 'Harshvardhan Singh Rathore',
-    role: 'Captain PCE',
+    role: 'Captain PIET',
     imageId: 'team-1'
   },
   {
