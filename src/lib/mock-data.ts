@@ -168,7 +168,7 @@ export const achievements = [
 export const teamMembers = [
   {
     id: 'team-1',
-    name: 'Navratan Solanki',
+    name: 'Harshvardhan Singh Rathore',
     role: 'Captain PCE',
     imageId: 'team-1'
   },
